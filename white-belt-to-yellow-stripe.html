@@ -1812,6 +1812,7 @@ img { max-width: 100%; display: block; }
 (function () {
   var TOTAL = 0;
   var SAVE_KEY = 'ttk_grading_10kup';
+  var NOTIFICATION_KEY = SAVE_KEY + '_nov_2026';
 
   /* ── Storage helpers: try localStorage, fall back to cookies ── */
   function storeSave(key, value) {
@@ -1991,7 +1992,7 @@ img { max-width: 100%; display: block; }
         body: JSON.stringify({
           studentName: sName,
           beltGrade: 'White Belt → Yellow Stripe',
-          gradingDate: 'July 2026',
+          gradingDate: '27 November 2026',
           checklistUrl: 'https://www.traintaekwondo.co.uk/white-belt-to-yellow-stripe.html'
         })
       }).catch(function() { /* silent fail — dashboard notification is best-effort */ });
@@ -2031,8 +2032,8 @@ img { max-width: 100%; display: block; }
       var lbl = document.getElementById('ttk-ready-label');
       if (lbl) lbl.textContent = 'Great work, ' + studentName + ' — see you on grading day! 🥋💥';
       /* Remember sent state and name */
-      try { storeSave(SAVE_KEY + '_sent', '1'); } catch(e) {}
-      try { storeSave(SAVE_KEY + '_name', studentName); } catch(e) {}
+      try { storeSave(NOTIFICATION_KEY + '_sent', '1'); } catch(e) {}
+      try { storeSave(NOTIFICATION_KEY + '_name', studentName); } catch(e) {}
       notifyDashboard(studentName);
     }
 
@@ -2081,11 +2082,11 @@ img { max-width: 100%; display: block; }
   /* If already sent in a previous session, lock the button */
   function checkAlreadySent() {
     try {
-      if (storeLoad(SAVE_KEY + '_sent') === '1') {
+      if (storeLoad(NOTIFICATION_KEY + '_sent') === '1') {
         var btn       = document.getElementById('ttk-ready-btn');
         var lbl       = document.getElementById('ttk-ready-label');
         var nameField = document.getElementById('ttk-name-field');
-        var savedName = storeLoad(SAVE_KEY + '_name') || '';
+        var savedName = storeLoad(NOTIFICATION_KEY + '_name') || '';
         if (btn) { btn.textContent = '✅ Mr Cook has been notified!'; btn.classList.add('sent'); }
         if (lbl) lbl.textContent = savedName
           ? 'Great work, ' + savedName + ' — see you on grading day! 🥋💥'

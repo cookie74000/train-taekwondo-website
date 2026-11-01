@@ -1934,6 +1934,7 @@ img { max-width: 100%; display: block; }
 (function () {
   'use strict';
   var SAVE_KEY = 'ttk_8kup_v1';
+  var NOTIFICATION_KEY = SAVE_KEY + '_nov_2026';
 
   function storeSave(key, value) {
     try { localStorage.setItem(key, value); } catch(e) {}
@@ -2032,7 +2033,7 @@ img { max-width: 100%; display: block; }
 
   window.ttk_reset8 = function() {
     if (!confirm('Clear all ticks and saved progress?')) return;
-    storeClear(SAVE_KEY); storeClear(SAVE_KEY + '_sent'); storeClear(SAVE_KEY + '_name');
+    storeClear(SAVE_KEY); storeClear(NOTIFICATION_KEY + '_sent'); storeClear(NOTIFICATION_KEY + '_name');
     document.querySelectorAll('.ttk-check-item').forEach(function(label) {
       var cb = label.querySelector('input[type="checkbox"]');
       if (cb) cb.checked = false;
@@ -2064,11 +2065,11 @@ img { max-width: 100%; display: block; }
 
   function checkAlreadySent8() {
     try {
-      if (storeLoad(SAVE_KEY + '_sent') === '1') {
+      if (storeLoad(NOTIFICATION_KEY + '_sent') === '1') {
         var btn = document.getElementById('ttk-ready-btn');
         var lbl = document.getElementById('ttk-ready-label');
         var nameField = document.getElementById('ttk-name-field');
-        var savedName = storeLoad(SAVE_KEY + '_name') || '';
+        var savedName = storeLoad(NOTIFICATION_KEY + '_name') || '';
         if (btn) { btn.textContent = '✅ Mr Cook has been notified!'; btn.classList.add('sent'); btn.style.pointerEvents = 'none'; }
         if (lbl) lbl.textContent = savedName ? 'Great work, ' + savedName + ' — see you on grading day! 🥋💥' : 'Great work — see you on grading day! 🥋💥';
         if (nameField) nameField.style.display = 'none';
@@ -2086,7 +2087,7 @@ img { max-width: 100%; display: block; }
         body: JSON.stringify({
           studentName: sName,
           beltGrade: 'Yellow Belt → Green Stripe',
-          gradingDate: 'July 2026',
+          gradingDate: '27 November 2026',
           checklistUrl: 'https://www.traintaekwondo.co.uk/yellow-belt-to-green-stripe.html'
         })
       }).catch(function() { /* silent fail — dashboard notification is best-effort */ });
@@ -2124,7 +2125,7 @@ img { max-width: 100%; display: block; }
         if (lbl) lbl.textContent = 'Great work, ' + name + ' — see you on grading day! 🥋💥';
         var nameField = document.getElementById('ttk-name-field');
         if (nameField) nameField.style.display = 'none';
-        storeSave(SAVE_KEY + '_sent', '1'); storeSave(SAVE_KEY + '_name', name);
+        storeSave(NOTIFICATION_KEY + '_sent', '1'); storeSave(NOTIFICATION_KEY + '_name', name);
         notifyDashboard8(name);
       } else {
         btn.textContent = '⚠️ Error — tap to try again'; btn.style.pointerEvents = 'auto'; btn.classList.add('active');

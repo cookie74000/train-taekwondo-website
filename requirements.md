@@ -17,3 +17,7 @@ Form must collect parent/guardian name, student name, student DOB, email, phone,
 ## Scope boundaries
 
 No new ads, paid spend, changes to existing campaigns, database changes, or automated availability updates are authorised. Counts are a manually maintained, dated snapshot, not live ClubManager capacity. The page can be built and reviewed with unknown counts; pending details must be disclosed on handoff. No unrelated site redesign or dashboard feature changes.
+
+## December 2026 Student Spotlight
+
+Add James Thompson as December's featured student, using the supplied `JamesStudentSpotlightBlank-Sheet1.pdf` and ten photographs. Confirmed questionnaire facts: age 11, seven years training, 1st Dan Black Belt, started in Ninja Skillz after his sister joined following a school taster, favourite twisting kick and Yul-Gok, proudest achievement Black Belt, goals 2nd Dan and a 720 kick. Use his own answers about confidence, Indomitable Spirit, technique, friends and thanks to Thomas/the Black Belts. Preserve the established Spotlight visual template and all older Spotlight pages. Update the index's latest feature and archive card to James, with descriptive metadata and an accessible full-size gallery. Resize/re-encode photographs without cropping, removing watermarks or modifying originals. Do not invent tournament results from medal photographs, training dates, personal details or quotes. Publish only these public-site changes; do not change the instructor dashboard's data or existing features.

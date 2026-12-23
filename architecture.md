@@ -4,7 +4,7 @@ The existing public website is static HTML/CSS/JavaScript on GitHub Pages, repos
 
 ## January intake implementation
 
-`january-intake.html` contains crawler-readable programme copy and all 13 beginner class cards. `january-intake.css` adds scoped responsive styling. `january-classes.json` is the single manual source of weekly class details and confirmed availability. `january-availability.mjs` implements validated, expiring availability states and age/class matching; `january-intake.mjs` handles filters, selection, enquiry form, analytics and updates. The existing public dashboard contact proxy remains the submission endpoint. No framework or dependency changes, new database or live-capacity claim.
+`january-intake.html` contains crawler-readable programme copy, 12 January class cards and a separate upcoming March Pocklington card. `january-intake.css` adds scoped responsive styling. `january-classes.json` is the single manual source of times, town-specific intake dates and owner-confirmed counts. `scripts/build-january-cards.py` generates static cards using the same availability function as the browser via Node; embedded data supports form/filter operation even if JSON refresh fails. `january-availability.mjs` implements validated, expiring availability states and age/class matching; `january-intake.mjs` handles filters, class/date selection, enquiry form, analytics and updates. The existing public dashboard contact proxy remains the submission endpoint. No framework or dependency changes, new database or live-capacity claim.
 
 ## Design
 
@@ -14,7 +14,11 @@ Headings use Russo One with Arial fallback; body uses Lato with system sans-seri
 
 ## Availability
 
-Per-class `remaining` is null until owner confirmation and requires `checkedAt`. Nonnegative integer counts younger than seven days are shown exactly; zero displays Full / waiting list, one to three Last places, larger counts Available. Stale, invalid, missing or future-dated counts are treated as unknown. Dates are displayed as manual snapshots; the page never calls them live. An enquiry does not reduce a count or guarantee booking.
+Per-class `remaining` requires owner confirmation and `checkedAt`. Nonnegative integers are shown exactly; zero displays Full / waiting list, one to three Last places, larger counts Available. January snapshots have explicit `expiresAt` at the end of each town's last intake date, avoiding the initial seven-day fallback hiding counts before the campaign. Invalid, missing, future-dated or expired snapshots become unknown. The 23 December date is visible; the page never calls these live. An enquiry does not reduce a count or guarantee booking. An `upcoming` March class has no invented count or January dates and always produces a March waiting-list enquiry.
+
+January date choices derive from each card's `intakeDates`; full / upcoming classes do not offer taster dates. Preferred date and snapshot context travel inside the existing ClubManager Message field, leaving the external API contract intact. Full and upcoming requests share waiting-list semantics with distinct March launch copy. The official logo is rendered at intrinsic aspect ratio; the Ninja portrait uses contained full-image composition. The high-page HeyGen placeholder is static, labelled unavailable, and has no fake play control.
+
+Availability refresh updates both status/CTA and the hero's full-class summary. No separate static full-class prose can contradict it. Without JavaScript, the HTML remains an explicitly historical 23 December snapshot and directs readers to confirm current availability by phone/email. Sending an enquiry locks enabled form controls and class CTAs ignore reselection; the submitted class is captured before awaiting the contact response so success and retry copy cannot drift.
 
 ## Review and delivery
 

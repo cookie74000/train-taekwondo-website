@@ -1,162 +1,208 @@
 {
   "intake": "January 2027",
-  "scheduleCheckedAt": "2026-12-11",
+  "scheduleCheckedAt": "2026-12-23",
   "availabilityMode": "manual_snapshot",
-  "notes": "Remaining and checkedAt must be owner-confirmed. Null is unknown. Confirmed snapshots expire after seven days. Zero enables waiting-list requests. Never decrement after an enquiry.",
+  "notes": "Owner-confirmed remaining places as of 23 December 2026, not live capacity. January snapshots expire after the town's final intake date. Zero enables waiting-list enquiries. The upcoming March class has no confirmed capacity, launch day or venue. Never decrement after an enquiry.",
   "classes": [
     {
-      "id": "ninja-york-early",
+      "id": "ninja-york",
       "programme": "ninja",
       "town": "York",
       "day": "Tuesday",
-      "time": "4:30pm",
+      "time": "5:00–5:30pm",
       "venue": "Lord Deramore’s Primary School",
-      "label": "York — Tuesday 4:30pm — Lord Deramore’s Primary School",
       "minAge": 3,
-      "maxAge": 4,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
-    },
-    {
-      "id": "ninja-york-basic",
-      "programme": "ninja",
-      "town": "York",
-      "day": "Tuesday",
-      "time": "5:00pm",
-      "venue": "Lord Deramore’s Primary School",
-      "label": "York — Tuesday 5:00pm — Lord Deramore’s Primary School",
-      "minAge": 5,
-      "maxAge": 6,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "maxAge": 7,
+      "remaining": 5,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-05",
+        "2027-01-12",
+        "2027-01-19"
+      ],
+      "expiresAt": "2027-01-19T23:59:59Z",
+      "label": "York — Tuesday 5:00–5:30pm — Lord Deramore’s Primary School"
     },
     {
       "id": "family-york",
       "programme": "family",
       "town": "York",
       "day": "Tuesday",
-      "time": "6:00pm",
+      "time": "6:00–7:00pm",
       "venue": "Archbishop Holgate’s School",
-      "label": "York — Tuesday 6:00pm — Archbishop Holgate’s School",
       "minAge": 5,
       "maxAge": null,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "remaining": 7,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-05",
+        "2027-01-12",
+        "2027-01-19"
+      ],
+      "expiresAt": "2027-01-19T23:59:59Z",
+      "label": "York — Tuesday 6:00–7:00pm — Archbishop Holgate’s School"
     },
     {
       "id": "ninja-beverley",
       "programme": "ninja",
       "town": "Beverley",
       "day": "Wednesday",
-      "time": "5:00pm",
+      "time": "5:00–5:30pm",
       "venue": "St Mary’s Primary School",
-      "label": "Beverley — Wednesday 5:00pm — St Mary’s Primary School",
       "minAge": 3,
       "maxAge": 7,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "remaining": 5,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-20"
+      ],
+      "expiresAt": "2027-01-20T23:59:59Z",
+      "label": "Beverley — Wednesday 5:00–5:30pm — St Mary’s Primary School"
     },
     {
       "id": "family-beverley",
       "programme": "family",
       "town": "Beverley",
       "day": "Wednesday",
-      "time": "5:30pm",
+      "time": "5:30–6:30pm",
       "venue": "St Mary’s Primary School",
-      "label": "Beverley — Wednesday 5:30pm — St Mary’s Primary School",
       "minAge": 5,
       "maxAge": null,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "remaining": 6,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-20"
+      ],
+      "expiresAt": "2027-01-20T23:59:59Z",
+      "label": "Beverley — Wednesday 5:30–6:30pm — St Mary’s Primary School"
     },
     {
       "id": "ninja-pocklington-early",
       "programme": "ninja",
       "town": "Pocklington",
       "day": "Thursday",
-      "time": "4:30pm",
+      "time": "4:30–5:00pm",
       "venue": "The Masonic Lodge",
-      "label": "Pocklington — Thursday 4:30pm — The Masonic Lodge",
       "minAge": 3,
       "maxAge": 4,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "remaining": 3,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-07",
+        "2027-01-14",
+        "2027-01-21"
+      ],
+      "expiresAt": "2027-01-21T23:59:59Z",
+      "label": "Pocklington — Thursday 4:30–5:00pm — The Masonic Lodge"
     },
     {
       "id": "ninja-pocklington-basic",
       "programme": "ninja",
       "town": "Pocklington",
       "day": "Thursday",
-      "time": "5:00pm",
+      "time": "5:00–5:30pm",
       "venue": "The Masonic Lodge",
-      "label": "Pocklington — Thursday 5:00pm — The Masonic Lodge",
       "minAge": 5,
       "maxAge": 7,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "remaining": 0,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-07",
+        "2027-01-14",
+        "2027-01-21"
+      ],
+      "expiresAt": "2027-01-21T23:59:59Z",
+      "label": "Pocklington — Thursday 5:00–5:30pm — The Masonic Lodge"
     },
     {
       "id": "spectrum-pocklington",
       "programme": "spectrum",
       "town": "Pocklington",
       "day": "Thursday",
-      "time": "5:30pm",
+      "time": "5:30–6:00pm",
       "venue": "The Masonic Lodge",
-      "label": "Pocklington — Thursday 5:30pm — The Masonic Lodge",
       "minAge": 7,
       "maxAge": 14,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": 8
+      "remaining": 3,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": 8,
+      "intakeDates": [
+        "2027-01-07",
+        "2027-01-14",
+        "2027-01-21"
+      ],
+      "expiresAt": "2027-01-21T23:59:59Z",
+      "label": "Pocklington — Thursday 5:30–6:00pm — The Masonic Lodge"
     },
     {
       "id": "ninja-stamford-early",
       "programme": "ninja",
       "town": "Stamford Bridge",
       "day": "Friday",
-      "time": "5:00pm",
+      "time": "5:00–5:30pm",
       "venue": "Stamford Bridge Village Hall",
-      "label": "Stamford Bridge — Friday 5:00pm — Stamford Bridge Village Hall",
       "minAge": 3,
       "maxAge": 4,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "remaining": 4,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22"
+      ],
+      "expiresAt": "2027-01-22T23:59:59Z",
+      "label": "Stamford Bridge — Friday 5:00–5:30pm — Stamford Bridge Village Hall"
     },
     {
       "id": "ninja-stamford-basic",
       "programme": "ninja",
       "town": "Stamford Bridge",
       "day": "Friday",
-      "time": "5:30pm",
+      "time": "5:30–6:00pm",
       "venue": "Stamford Bridge Village Hall",
-      "label": "Stamford Bridge — Friday 5:30pm — Stamford Bridge Village Hall",
       "minAge": 5,
       "maxAge": 7,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "remaining": 3,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22"
+      ],
+      "expiresAt": "2027-01-22T23:59:59Z",
+      "label": "Stamford Bridge — Friday 5:30–6:00pm — Stamford Bridge Village Hall"
     },
     {
       "id": "family-stamford",
       "programme": "family",
       "town": "Stamford Bridge",
       "day": "Friday",
-      "time": "6:00pm",
+      "time": "6:00–7:00pm",
       "venue": "Stamford Bridge Village Hall",
-      "label": "Stamford Bridge — Friday 6:00pm — Stamford Bridge Village Hall",
       "minAge": 5,
       "maxAge": null,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "remaining": 0,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22"
+      ],
+      "expiresAt": "2027-01-22T23:59:59Z",
+      "label": "Stamford Bridge — Friday 6:00–7:00pm — Stamford Bridge Village Hall"
     },
     {
       "id": "ninja-market-weighton",
@@ -165,26 +211,55 @@
       "day": "Saturday",
       "time": "9:00am",
       "venue": "Market Weighton Community Hall",
-      "label": "Market Weighton — Saturday 9:00am — Market Weighton Community Hall",
       "minAge": 3,
       "maxAge": 7,
-      "remaining": null,
-      "checkedAt": null,
-      "capacity": null
+      "remaining": 4,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-09",
+        "2027-01-16",
+        "2027-01-23"
+      ],
+      "expiresAt": "2027-01-23T23:59:59Z",
+      "label": "Market Weighton — Saturday 9:00am — Market Weighton Community Hall"
     },
     {
       "id": "family-market-weighton",
       "programme": "family",
       "town": "Market Weighton",
       "day": "Saturday",
-      "time": "9:30am",
+      "time": "9:30–10:30am",
       "venue": "Market Weighton Community Hall",
-      "label": "Market Weighton — Saturday 9:30am — Market Weighton Community Hall",
+      "minAge": 5,
+      "maxAge": null,
+      "remaining": 6,
+      "checkedAt": "2026-12-23T16:15:00Z",
+      "capacity": null,
+      "intakeDates": [
+        "2027-01-09",
+        "2027-01-16",
+        "2027-01-23"
+      ],
+      "expiresAt": "2027-01-23T23:59:59Z",
+      "label": "Market Weighton — Saturday 9:30–10:30am — Market Weighton Community Hall"
+    },
+    {
+      "id": "family-pocklington-march",
+      "programme": "family",
+      "town": "Pocklington",
+      "day": "Thursday",
+      "time": "6:00–7:00pm",
+      "venue": "Venue to be confirmed",
       "minAge": 5,
       "maxAge": null,
       "remaining": null,
       "checkedAt": null,
-      "capacity": null
+      "capacity": null,
+      "intakeDates": [],
+      "upcoming": true,
+      "startMonth": "2027-03",
+      "label": "Pocklington — Thursday 6:00–7:00pm — Venue to be confirmed · March 2027 waiting list"
     }
   ]
 }

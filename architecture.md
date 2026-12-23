@@ -2,6 +2,10 @@
 
 The existing public website is static HTML/CSS/JavaScript on GitHub Pages, repository `cookie74000/train-taekwondo-website`, canonical domain `www.traintaekwondo.co.uk`. The instructor dashboard is a separate React/Vite/Express project in `/home/ubuntu/tkd-dashboard`; it is not the public website's frontend. The restored partial public files remain in `/home/ubuntu/train-taekwondo-timetable-update`; a full clean Git clone was recovered to `/home/ubuntu/train-taekwondo-january` without altering those originals.
 
+## Main-site current-content maintenance
+
+The December review is content-only: inspect all static HTML for outdated 2026 announcements and internal-link health, then independently review high-traffic core/programme pages. Update now-running class wording and confirmed times without redesigning templates. Historical Spotlights are untouched; expired campaign pages retain historical detail with an unmistakable archive notice and current-intake link. Pending 2027 events use a confirmation-needed message rather than invented dates. Persistent regression tests protect corrected copy, schedules and archive/current routing. Publication remains GitHub Pages main/root; mirrored managed preview content is review-only and does not alter dashboard features or the database.
+
 ## January intake implementation
 
 `january-intake.html` contains crawler-readable programme copy, 12 January class cards and a separate upcoming March Pocklington card. `january-intake.css` adds scoped responsive styling. `january-classes.json` is the single manual source of times, town-specific intake dates and owner-confirmed counts. `scripts/build-january-cards.py` generates static cards using the same availability function as the browser via Node; embedded data supports form/filter operation even if JSON refresh fails. `january-availability.mjs` implements validated, expiring availability states and age/class matching; `january-intake.mjs` handles filters, class/date selection, enquiry form, analytics and updates. The existing public dashboard contact proxy remains the submission endpoint. No framework or dependency changes, new database or live-capacity claim.

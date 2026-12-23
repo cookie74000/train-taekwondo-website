@@ -447,8 +447,14 @@ img { max-width: 100%; display: block; }
     gtag('js', new Date());
     gtag('config', 'G-J4YNS2XYEZ');
   </script>
+<script src="grading-submission-status.js" defer></script>
+<style>#ttk-ready-btn[aria-disabled="true"]{pointer-events:none!important;opacity:0.65;cursor:not-allowed;}</style>
 </head>
 <body>
+<section id="grading-date-notice" aria-label="Grading submissions update" style="background:#e8c414;color:#000;padding:18px 24px;text-align:center;font-family:Arial,sans-serif;line-height:1.6;">
+  <strong>Next grading date to be confirmed.</strong> The November 2026 grading has passed. Checklists remain available for practice, and you can keep saving your progress. New grading submissions are paused so they do not go into the old list. <a href="contact.html" style="color:#000;text-decoration:underline;">Contact Gavin about the next grading</a>.
+</section>
+
 
 <!-- HEADER -->
 <header class="site-header">
@@ -1350,7 +1356,7 @@ function toggleMobileSection(sectionId, btn) {
         body: JSON.stringify({
           studentName: sName,
           beltGrade: '1st Dan → 2nd Dan',
-          gradingDate: '27 November 2026',
+          gradingDate: window.TRAIN_GRADING_DATE,
           checklistUrl: 'https://www.traintaekwondo.co.uk/black-belt-to-2nd-dan.html'
         })
       }).catch(function() { /* silent fail — dashboard notification is best-effort */ });
@@ -1358,6 +1364,8 @@ function toggleMobileSection(sectionId, btn) {
   }
   
   window.ttk_notify_ready1d = function() {
+    if (window.TRAIN_GRADING_SUBMISSIONS_OPEN !== true) return;
+
     var btn = document.getElementById('ttk-ready-btn');
     if (!btn || !btn.classList.contains('active')) return;
     var nameInput = document.getElementById('ttk-student-name');

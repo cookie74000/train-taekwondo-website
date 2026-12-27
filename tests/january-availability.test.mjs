@@ -112,11 +112,16 @@ test('March is a separate waiting list, with no invented January date, venue or 
   assert.equal(referenceDateFor(march), '2027-03-01');
   assert.ok(html.includes('Not a January intake.'));
 });
-test('HeyGen placeholder is high on the page, not a pretend playable video', () => {
-  assert.ok(html.indexOf('id="heygen-placeholder"') < html.indexOf('id="classes"'));
-  const placeholder = html.match(/<div class="heygen-placeholder"[\s\S]*?<\/div>/)[0];
-  assert.ok(placeholder.includes('not yet available to play'));
-  assert.ok(!/<(?:button|iframe|video)\b/.test(placeholder));
-  assert.ok(html.includes('https://www.youtube.com/embed/22WZjqHc9D8'));
-  assert.ok(html.includes('class="ninja-portrait"'));
+test('HeyGen welcome player is above classes and uses the supplied video asset', () => {
+  const playerStart = html.indexOf('id="january-welcome-video"');
+  const classesStart = html.indexOf('id="classes"');
+  assert.ok(playerStart >= 0 && playerStart < classesStart);
+  const player = html.match(/<video\b[^>]*id="january-welcome-video"[^>]*>[\s\S]*?<\/video>/)[0];
+  assert.ok(/\bcontrols(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?/.test(player));
+  assert.ok(/\bplaysinline(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?/.test(player));
+  assert.match(player, /\bpreload="metadata"/);
+  assert.match(player, /\bposter="images\/january-2027-welcome-poster\.jpg"/);
+  assert.doesNotMatch(player, /\bautoplay(?:\s*=|\s|>)/);
+  assert.match(player, /<source\b[^>]*src="videos\/january-2027-welcome\.mp4"[^>]*type="video\/mp4"[^>]*>/);
+  assert.doesNotMatch(player, /Video coming soon/);
 });

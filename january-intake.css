@@ -20,16 +20,15 @@
 .welcome-layout{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:center}
 .welcome-layout>div>p{color:var(--muted);max-width:490px}
 .welcome-layout .kicker{color:var(--gold)}
-.heygen-placeholder{min-height:265px;padding:32px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;border:1px dashed #8b7737;border-radius:8px;background:#151a21}
-.video-label{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:.68rem;font-weight:900;color:var(--gold);margin-bottom:14px}
-.heygen-placeholder strong{font-size:1.45rem;line-height:1.3}
-.heygen-placeholder p{font-size:.9rem;margin:12px 0 18px}
-.placeholder-note{font-size:.72rem;color:var(--muted)}
+.heygen-player{margin:0;width:min(100%,315px);justify-self:center}
+.heygen-player video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#000;border:1px solid #8b7737;border-radius:8px}
+.heygen-player figcaption{margin-top:12px;font-size:.8rem;color:var(--muted)}
+.heygen-player figcaption a{color:var(--gold);text-underline-offset:3px}
 .intake-dates{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:22px 0}
 .intake-dates>div{padding:15px 13px;border-left:2px solid var(--gold);background:#151a21}
 .intake-dates strong,.intake-dates span{display:block;font-size:.78rem}
 .intake-dates strong{color:var(--gold);line-height:1.5;margin-bottom:5px}
 .intake-dates span{color:#e2e5e9}
 @media(max-width:1020px){.intake-dates{grid-template-columns:repeat(3,minmax(0,1fr))}.welcome-layout{gap:28px}}
-@media(max-width:760px){.welcome-layout{grid-template-columns:1fr;gap:20px}.welcome-video{padding:35px 0}.heygen-placeholder{min-height:230px;padding:25px}.intake-dates{grid-template-columns:repeat(2,minmax(0,1fr))}.programme-panel img.ninja-portrait{height:100%;min-height:300px;max-height:470px}.footer .brand{max-width:100%}}
+@media(max-width:760px){.welcome-layout{grid-template-columns:1fr;gap:20px}.welcome-video{padding:35px 0}.intake-dates{grid-template-columns:repeat(2,minmax(0,1fr))}.programme-panel img.ninja-portrait{height:100%;min-height:300px;max-height:470px}.footer .brand{max-width:100%}}
 @media(max-width:440px){.programme-panel img.ninja-portrait{height:320px;min-height:0;max-height:none}.intake-dates>div{padding:12px 10px}.intake-dates strong,.intake-dates span{font-size:.73rem}}
